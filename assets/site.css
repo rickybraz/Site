@@ -211,3 +211,5 @@ dialog>div{display:flex;gap:16px;justify-content:center;margin-top:10px}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}
 }
 
+/* registros */
+.proofs{padding:42px 0}.proof{display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:40px 0;border-top:1px solid var(--rule)}.proof img{margin:0 0 15px}.proofs summary{cursor:pointer;font:1.5rem var(--serif)}.proofs details{margin-bottom:36px}.proofs .btn{white-space:normal}.proofs h2{overflow-wrap:anywhere}@media(max-width:740px){.proof{display:block}.proofs .btn{display:block;text-align:center}}

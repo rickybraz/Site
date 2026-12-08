@@ -19,7 +19,7 @@ Acesse http://localhost:8000/Site/ e encerre o servidor com Ctrl+C.
 1. Guarde uma cópia da versão anterior do repositório Site da conta rickybraz. Confira em Settings → Pages qual pasta está publicada.
 2. Para publicar pela raiz da branch main, envie o conteúdo descompactado para a raiz do repositório. Use Add file → Upload files ou o Git. Mantenha as pastas assets, imagens e documentos. O index.html precisa ficar diretamente na raiz, sem uma segunda pasta Site. O arquivo oculto .nojekyll pode ser incluído pelo Git ou criado vazio em Add file → Create new file. Este site também usa nomes compatíveis com o processamento padrão do Pages.
 3. Confirme as alterações em Commit changes. Se a publicação já estiver configurada pela raiz da main, mantenha a configuração. Caso precise ativá-la, selecione Settings → Pages → Deploy from a branch → main → /(root) → Save. Se preferir manter uma publicação existente em /docs, coloque todos os arquivos dentro de /docs e preserve essa configuração.
-4. Confira a implantação em Actions. Abra o endereço público e teste o menu, as fotos, os três PDFs e os contatos. Verifique se arquivos antigos que ficaram no repositório ainda devem estar públicos.
+4. Confira a implantação em Actions. Abra o endereço público e teste o menu, as fotos, os PDFs e os contatos. Verifique se arquivos antigos que ficaram no repositório ainda devem estar públicos.
 
 O README pode ficar fora da publicação. Não é necessário instalar pacotes ou executar uma compilação.
 
@@ -48,3 +48,7 @@ https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a
 
 Guia de SEO do Google
 https://developers.google.com/search/docs/fundamentals/seo-starter-guide?hl=pt-br
+
+## Comprovação das participações
+
+A seção fica em materiais.html#comprovacoes. A programação de Itajaí está em documentos/itajai.pdf. Publique somente o conteúdo da pasta Site GitHub Pages. Os endereços individuais do canal 100pauta ficam nos documentos internos até o lançamento.
