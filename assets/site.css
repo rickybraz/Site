@@ -138,7 +138,7 @@ dialog>div{display:flex;gap:16px;justify-content:center;margin-top:10px}
 .gallery{grid-template-columns:repeat(2,minmax(0,1fr))}
 }
 
-@media(max-width:820px){.bar{min-height:66px;flex-wrap:wrap;gap:0}
+@media(max-width:990px){.bar{min-height:66px;flex-wrap:wrap;gap:0}
 .brand img{width:48px;height:42px}
 .bar nav{flex-basis:100%;flex-direction:column;align-items:stretch;gap:0;padding:12px 0 20px}
 .bar nav a{padding:11px 5px}
@@ -213,3 +213,5 @@ dialog>div{display:flex;gap:16px;justify-content:center;margin-top:10px}
 
 /* registros */
 .proofs{padding:42px 0}.proof{display:grid;grid-template-columns:1fr 1fr;gap:5%;padding:40px 0;border-top:1px solid var(--rule)}.proof img{margin:0 0 15px}.proofs summary{cursor:pointer;font:1.5rem var(--serif)}.proofs details{margin-bottom:36px}.proofs .btn{white-space:normal}.proofs h2{overflow-wrap:anywhere}@media(max-width:740px){.proof{display:block}.proofs .btn{display:block;text-align:center}}
+
+#conteudo .jumps{flex-wrap:wrap;gap:10px;margin-top:20px} [id^="ano"] h3 a{text-decoration-thickness:1px;text-decoration-color:var(--bronze)} [id^="ano"] h3 a:hover{color:var(--bronze)} .heading{flex-wrap:wrap}

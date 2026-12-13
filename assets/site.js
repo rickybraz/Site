@@ -5,7 +5,7 @@ function menu(on){nav.classList.toggle('open',on);toggle.setAttribute('aria-expa
 toggle.onclick=()=>menu(!nav.classList.contains('open'));
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){menu(false);toggle.focus()}});
 document.addEventListener('click',e=>{if(!e.target.closest('header')||e.target.closest('#nav a'))menu(false)});
-const mobile=matchMedia('(max-width:820px)');
+const mobile=matchMedia('(max-width:990px)');
 function resize(){toggle.hidden=!mobile.matches;menu(false)}
 resize();mobile.addEventListener('change',resize);document.documentElement.classList.add('js');
 const slides=all('template[data-slide]');
